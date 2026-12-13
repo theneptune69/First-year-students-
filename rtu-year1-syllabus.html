@@ -1,0 +1,1718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>RTU B.Tech Year 1 Syllabus — Prince Kumar</title>
+
+  <meta name="theme-color" content="#eef7f1" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="RTU Syllabus" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236ee7b7'/%3E%3Cstop offset='100%25' stop-color='%2334d399'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='120' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='165' fill='%23064e3b'%3ERTU%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-base: #eef7f1;
+      --text-main: #132a20;
+      --text-soft: #4e6b5c;
+      --glass-bg: rgba(255, 255, 255, 0.64);
+      --glass-strong: rgba(255, 255, 255, 0.88);
+      --glass-border: rgba(255, 255, 255, 0.92);
+      --glass-shadow: 0 12px 32px rgba(22, 101, 52, 0.08), inset 0 1px 1px rgba(255, 255, 255, 0.95);
+      --mint-accent: #10b981;
+      --mint-deep: #047857;
+      --mint-soft: rgba(167, 243, 208, 0.55);
+      --sage-soft: rgba(209, 250, 229, 0.65);
+      --amber-soft: rgba(254, 243, 199, 0.85);
+      --amber-text: #92400e;
+      --rose-soft: rgba(255, 228, 230, 0.85);
+      --rose-text: #9f1239;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      min-height: 100vh;
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 10% 8%, rgba(167, 243, 208, 0.72) 0%, transparent 46%),
+        radial-gradient(circle at 90% 14%, rgba(187, 247, 208, 0.68) 0%, transparent 48%),
+        radial-gradient(circle at 80% 78%, rgba(204, 251, 241, 0.72) 0%, transparent 50%),
+        radial-gradient(circle at 18% 88%, rgba(220, 252, 231, 0.80) 0%, transparent 50%),
+        var(--bg-base);
+      background-attachment: fixed;
+      padding: 16px 15px 110px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* Student Identity Header Card */
+    .id-banner {
+      background: var(--glass-bg);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+      border-radius: 26px;
+      padding: 20px;
+      margin-bottom: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .id-banner::after {
+      content: '';
+      position: absolute;
+      top: -40px;
+      right: -40px;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(52, 211, 153, 0.25), transparent 70%);
+      pointer-events: none;
+    }
+
+    .id-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .student-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .student-meta {
+      font-size: 0.79rem;
+      color: var(--text-soft);
+      margin-top: 5px;
+      line-height: 1.45;
+    }
+
+    .badge-row {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.73rem;
+      font-weight: 600;
+      background: var(--glass-strong);
+      border: 1px solid rgba(255,255,255,0.95);
+      color: var(--mint-deep);
+      box-shadow: 0 3px 10px rgba(16, 185, 129, 0.08);
+    }
+
+    .progress-wrap {
+      margin-top: 14px;
+      background: rgba(255, 255, 255, 0.65);
+      border-radius: 16px;
+      padding: 11px 14px;
+      border: 1px solid rgba(255,255,255,0.9);
+    }
+
+    .progress-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.77rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .progress-bar {
+      height: 8px;
+      background: rgba(16, 185, 129, 0.14);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #34d399, #059669);
+      transition: width 0.35s ease;
+    }
+
+    /* Navigation Tabs */
+    .nav-tabs {
+      display: flex;
+      gap: 6px;
+      padding: 6px;
+      background: rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 999px;
+      margin-bottom: 16px;
+      overflow-x: auto;
+      box-shadow: 0 6px 20px rgba(22, 101, 52, 0.06);
+    }
+
+    .nav-tabs::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      flex: 1;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-soft);
+      padding: 9px 13px;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--glass-strong);
+      color: var(--mint-deep);
+      border-color: #fff;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.14);
+    }
+
+    /* Search & Filter Bar */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 200px;
+      background: var(--glass-strong);
+      border: 1px solid #fff;
+      border-radius: 999px;
+      padding: 10px 16px;
+      font-size: 0.84rem;
+      color: var(--text-main);
+      outline: none;
+      box-shadow: 0 4px 14px rgba(22, 101, 52, 0.05);
+    }
+
+    .filter-chip {
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: 1px solid #fff;
+      background: rgba(255, 255, 255, 0.65);
+      font-size: 0.77rem;
+      font-weight: 600;
+      color: var(--text-soft);
+      cursor: pointer;
+    }
+
+    .filter-chip.active {
+      background: linear-gradient(135deg, #34d399, #10b981);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.24);
+    }
+
+    /* Subject Cards */
+    .subject-card {
+      background: var(--glass-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+      border-radius: 22px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .subject-header {
+      padding: 16px 18px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sub-code {
+      display: inline-block;
+      font-size: 0.70rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--sage-soft);
+      color: var(--mint-deep);
+      margin-bottom: 5px;
+    }
+
+    .sub-title {
+      font-size: 1.0rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .sub-info {
+      font-size: 0.76rem;
+      color: var(--text-soft);
+      margin-top: 3px;
+    }
+
+    .sub-right {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .sub-pct {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--mint-deep);
+    }
+
+    .chevron {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+      margin-top: 3px;
+    }
+
+    .subject-body {
+      padding: 0 18px 18px;
+      border-top: 1px solid rgba(16, 185, 129, 0.12);
+    }
+
+    .must-study-box {
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, rgba(254, 243, 199, 0.78), rgba(209, 250, 229, 0.65));
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      font-size: 0.79rem;
+      line-height: 1.48;
+      color: #1f2937;
+    }
+
+    .must-study-box strong {
+      color: var(--amber-text);
+      display: block;
+      margin-bottom: 3px;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .unit-block {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+    }
+
+    .unit-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .unit-name {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--mint-deep);
+    }
+
+    .unit-hrs {
+      font-size: 0.71rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--mint-soft);
+      color: var(--mint-deep);
+    }
+
+    .topic-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 6px 0;
+      border-bottom: 1px dashed rgba(16, 185, 129, 0.15);
+      font-size: 0.81rem;
+      line-height: 1.42;
+      cursor: pointer;
+    }
+
+    .topic-row:last-child { border-bottom: none; }
+
+    .topic-row input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      accent-color: var(--mint-accent);
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .topic-row.done .topic-text {
+      text-decoration: line-through;
+      color: var(--text-soft);
+    }
+
+    .tag-sure {
+      display: inline-block;
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--rose-soft);
+      color: var(--rose-text);
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+
+    .tag-rtu {
+      display: inline-block;
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      color: var(--amber-text);
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+
+    /* CGPA Calculator & Tools */
+    .glass-panel {
+      background: var(--glass-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+      border-radius: 22px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+
+    .sgpa-hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(167, 243, 208, 0.65), rgba(255, 255, 255, 0.85));
+      border: 1px solid #fff;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .sgpa-big {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      color: var(--mint-deep);
+    }
+
+    .grade-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid #fff;
+      margin-bottom: 8px;
+    }
+
+    .grade-select {
+      padding: 6px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      background: #fff;
+      font-size: 0.80rem;
+      font-weight: 600;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .btn-mint {
+      background: linear-gradient(135deg, #34d399, #10b981);
+      color: #fff;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.80rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.25);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.8);
+      color: var(--mint-deep);
+      border: 1px solid #fff;
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-size: 0.80rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+
+  <!-- Student Profile Header -->
+  <header class="id-banner">
+    <div class="id-top">
+      <div>
+        <div class="student-name">Prince Kumar • प्रिंस कुमार</div>
+        <div class="student-meta">
+          ID: <strong>2026KRCSE030</strong> • B.Tech CSE (Batch 2026–30) • Section B (Room R2)<br>
+          Government Engineering College, Bharatpur • RTU Kota (NEP 2020)
+        </div>
+      </div>
+      <div style="text-align:right;">
+        <span class="pill">🌿 Year 1 Complete</span>
+      </div>
+    </div>
+
+    <div class="badge-row">
+      <span class="pill">📚 Sem 1: 18 Credits</span>
+      <span class="pill">📘 Sem 2: 19 Credits</span>
+      <span class="pill">🎓 Total Year 1: 37 Credits</span>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-head">
+        <span>Overall Syllabus Mastery</span>
+        <span id="overall-progress-text">0% (0 / 0 topics)</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="overall-progress-fill"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Tabs -->
+  <nav class="nav-tabs">
+    <button class="tab-btn active" onclick="switchTab('sem1', this)">🌱 Sem 1 Syllabus</button>
+    <button class="tab-btn" onclick="switchTab('sem2', this)">🌿 Sem 2 Syllabus</button>
+    <button class="tab-btn" onclick="switchTab('sure', this)">🔥 RTU Sure-Shot</button>
+    <button class="tab-btn" onclick="switchTab('cgpa', this)">🧮 CGPA Calc</button>
+    <button class="tab-btn" onclick="switchTab('kit', this)">🎒 Student Kit</button>
+  </nav>
+
+  <!-- TAB 1 & 2: SEMESTER SYLLABUS -->
+  <section id="view-syllabus">
+    <div class="filter-bar">
+      <input type="text" id="search-box" class="search-input" placeholder="Search any topic, unit, or subject (e.g., Cayley-Hamilton, EDTA, K-Map, Python)..." oninput="renderSyllabus()" />
+      <button class="filter-chip active" id="chip-all" onclick="setTypeFilter('all')">All</button>
+      <button class="filter-chip" id="chip-theory" onclick="setTypeFilter('Theory')">Theory</button>
+      <button class="filter-chip" id="chip-lab" onclick="setTypeFilter('Lab')">Labs</button>
+      <button class="filter-chip" id="chip-sureshot" onclick="setTypeFilter('sureshot')">🔥 High-Yield</button>
+    </div>
+    <div id="syllabus-container"></div>
+  </section>
+
+  <!-- TAB 3: RTU SURE-SHOT EXAM GUIDE -->
+  <section id="view-sure" class="hidden">
+    <div class="glass-panel">
+      <h2 style="font-family:'Fraunces',serif; font-size:1.3rem; color:var(--mint-deep); margin-bottom:6px;">
+        🔥 RTU Exam Survival & Sure-Shot Blueprint
+      </h2>
+      <p style="font-size:0.82rem; color:var(--text-soft); line-height:1.5; margin-bottom:14px;">
+        Based on RTU Kota B.Tech 1st Year exam patterns (Mid-Terms + End-Sem University Papers), these topics repeatedly carry 70%+ weightage. Master these first before touching low-yield edge topics.
+      </p>
+      <div id="sureshot-list"></div>
+    </div>
+  </section>
+
+  <!-- TAB 4: RTU NEP-2020 SGPA & CGPA CALCULATOR -->
+  <section id="view-cgpa" class="hidden">
+    <div class="glass-panel">
+      <div class="sgpa-hero">
+        <div>
+          <div style="font-size:0.78rem; font-weight:700; color:var(--mint-deep); text-transform:uppercase;">Predicted Year 1 CGPA</div>
+          <div class="sgpa-big" id="cgpa-display">9.00</div>
+          <div style="font-size:0.78rem; color:var(--text-soft);" id="sgpa-breakdown">Sem 1 SGPA: 9.00 • Sem 2 SGPA: 9.00</div>
+        </div>
+        <div style="text-align:right; font-size:0.76rem; color:var(--text-soft); line-height:1.5;">
+          <strong>RTU 10-Point Grade Scale:</strong><br>
+          O (10) • A+ (9) • A (8) • B+ (7)<br>
+          B (6) • C (5) • P (4) • F (0)
+        </div>
+      </div>
+
+      <h3 style="font-size:0.95rem; font-weight:700; color:var(--mint-deep); margin:10px 0 8px;">Semester 1 Courses (18 Credits)</h3>
+      <div id="cgpa-sem1"></div>
+
+      <h3 style="font-size:0.95rem; font-weight:700; color:var(--mint-deep); margin:16px 0 8px;">Semester 2 Courses (19 Credits)</h3>
+      <div id="cgpa-sem2"></div>
+    </div>
+  </section>
+
+  <!-- TAB 5: STUDENT SURVIVAL KIT & BACKUP -->
+  <section id="view-kit" class="hidden">
+    <div class="glass-panel">
+      <h3 style="font-family:'Fraunces',serif; font-size:1.25rem; color:var(--mint-deep); margin-bottom:8px;">
+        🎯 Smart RTU Exam & Lab Strategy for Prince
+      </h3>
+      <div class="unit-block">
+        <div class="unit-name">1. How RTU End-Sem Papers Are Structured</div>
+        <p style="font-size:0.81rem; color:var(--text-main); line-height:1.55; margin-top:6px;">
+          • <strong>Part A (Short Answers):</strong> Definitions, formulas, laws, and circuit/code snippets from all 5 units.<br>
+          • <strong>Part B (Medium Analytical):</strong> Standard numericals (EDTA hardness, Bomb calorimeter, K-Map reduction, C loop tracing, Eigenvalues).<br>
+          • <strong>Part C (Long Descriptive/Design):</strong> Full derivations, block diagrams (Rotary kiln, Bomb calorimeter, BJT/Rectifier), and complete C/Python programs. Always draw neat labeled diagrams!
+        </p>
+      </div>
+      <div class="unit-block">
+        <div class="unit-name">2. Lab Practical & Viva Rules (Easy 9+ Grade Booster)</div>
+        <p style="font-size:0.81rem; color:var(--text-main); line-height:1.55; margin-top:6px;">
+          • Practical labs carry 1 credit each with high internal scoring—keep your Chemistry (10 experiments) and PPS C Lab (12 programs) files signed on time.<br>
+          • For Chemistry viva, memorize indicator color changes (EBT wine-red to sky-blue in EDTA; Phenolphthalein & Methyl Orange endpoints) and formulas.
+        </p>
+      </div>
+      <div class="unit-block">
+        <div class="unit-name">3. Save or Restore Your Syllabus Progress</div>
+        <p style="font-size:0.80rem; color:var(--text-soft); margin:6px 0 10px;">
+          All your checked topics and CGPA selections save automatically in your browser. Export a backup JSON anytime.
+        </p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn-mint" onclick="exportProgress()">⬇ Export Progress</button>
+          <label class="btn-ghost" style="cursor:pointer;">
+            ⬆ Import Progress
+            <input type="file" accept=".json" style="display:none;" onchange="importProgress(event)" />
+          </label>
+          <button class="btn-ghost" onclick="resetProgress()">↺ Reset All</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const SYLLABUS_DATA = [
+      // ================= SEMESTER 1 =================
+      {
+        sem: 1,
+        type: 'Theory',
+        code: 'CSLC101 (MATHLC101)',
+        title: 'Engineering Mathematics',
+        credits: 4,
+        ltp: '3-1-0',
+        sureShotNote: 'Cayley-Hamilton theorem + Eigenvalues (Unit 1), Lagrange multipliers & double integrals (Unit 2), Half-range Fourier series (Unit 3), Gauss/Stokes theorem applications (Unit 4), and Bernoulli/Exact ODEs (Unit 5) are guaranteed RTU questions.',
+        units: [
+          {
+            unit: 'Unit 1: Matrix Algebra',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Rank of a matrix & Solution of linear simultaneous equations', sure: true },
+              { text: 'Eigenvalues and Eigenvectors of a matrix', sure: true },
+              { text: 'Cayley-Hamilton theorem (Statement only) & finding inverse', sure: true },
+              { text: 'Diagonalization of a matrix', sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 2: Multivariable Calculus',
+            hrs: '13 Hrs',
+            topics: [
+              { text: 'Functions of two variables: Limit, Continuity & Partial derivatives', sure: false },
+              { text: "Euler's theorem on homogeneous functions, Chain rule & total derivative", sure: true },
+              { text: "Jacobians & Taylor's theorem for two variables (Statement only)", sure: true },
+              { text: "Maxima and minima of two/more variables & Lagrange's undetermined multipliers", sure: true },
+              { text: 'Multiple Integration: Double and triple integrals', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 3: Fourier Series',
+            hrs: '5 Hrs',
+            topics: [
+              { text: 'Fourier series and its convergence', sure: false },
+              { text: 'Fourier series of even and odd functions', sure: true },
+              { text: 'Fourier half-range sine and cosine series', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Vector Calculus',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Gradient, divergence and curl, vector identities & directional derivatives', sure: true },
+              { text: 'Line, surface and volume integrals', sure: false },
+              { text: "Gauss, Stokes and Green's theorems (Statement only) and their applications", sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 5: Ordinary Differential Equations',
+            hrs: '8 Hrs',
+            topics: [
+              { text: "First-order linear ODEs (Integrating Factor) & Bernoulli's differential equation", sure: true },
+              { text: 'Exact differential equations & condition for exactness', sure: true },
+              { text: 'Solution of first-order nonlinear differential equations', sure: false },
+              { text: 'Higher-order linear ODEs with constant coefficients (differential operator method)', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 1,
+        type: 'Theory',
+        code: 'CSLC102 (CHEMLC101)',
+        title: 'Engineering Chemistry',
+        credits: 3,
+        ltp: '3-0-0',
+        sureShotNote: 'EDTA & Zeolite numericals (Unit 1), Bomb Calorimeter / Dulong formula numericals + Proximate/Ultimate analysis (Unit 2), Electrochemical corrosion & Lead-Acid/Li-ion battery (Unit 3), Rotary Kiln Portland cement + Aspirin/Paracetamol synthesis (Unit 4), and 12 Principles of Green Chemistry + 5R E-Waste (Unit 5).',
+        units: [
+          {
+            unit: 'Unit 1: Water Technology',
+            hrs: '7 Hrs',
+            topics: [
+              { text: 'Common impurities, units of hardness & determination by EDTA complexometric method', sure: true },
+              { text: 'Municipal water supply: Sedimentation, filtration, disinfection & break-point chlorination', sure: true },
+              { text: 'Boiler troubles: Scale & Sludge formation, Priming and Foaming (causes & removal)', sure: true },
+              { text: 'Water softening methods (Zeolite & Demineralization) + Hardness/Zeolite numericals', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 2: Fuels',
+            hrs: '7 Hrs',
+            topics: [
+              { text: "Solid fuels: Coal classification, Proximate & Ultimate analysis, Otto-Hoffmann's oven", sure: true },
+              { text: 'Bomb Calorimeter & numericals on Calorific Value (Bomb & Dulong formula)', sure: true },
+              { text: 'Liquid fuels: Refining of petroleum, Cracking, Synthetic petrol, Octane & Cetane number', sure: true },
+              { text: "Gaseous fuels: Oil gas composition & Calorific value by Junker's calorimeter", sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 3: Corrosion, Storage Batteries & Polymer',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Dry (chemical) & Wet (electrochemical) corrosion, Galvanic, Caustic embrittlement & Pitting', sure: true },
+              { text: 'Corrosion protection: Galvanization, Tinning, Cathodic protection & Sacrificial anode', sure: true },
+              { text: 'Storage Batteries: Capacity, DoD, Lead-Acid, Ni-Cd & Lithium-ion batteries', sure: true },
+              { text: 'Polymers: Composites, conducting & biodegradable polymers, PVC, Teflon, Bakelite, Buna-S, Buna-N', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Portland Cement, Lubricants & Drugs',
+            hrs: '7 Hrs',
+            topics: [
+              { text: 'Portland Cement: Rotary kiln manufacturing, setting & hardening chemistry, role of gypsum', sure: true },
+              { text: 'Lubricants: Classification, mechanism, Viscosity Index, Flash/Fire point, Cloud/Pour point', sure: true },
+              { text: 'Drugs: Preparation, properties, Block Flow Diagram (BFD) & uses of Aspirin and Paracetamol', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 5: Environmental Pollution, Green Chemistry & E-Waste',
+            hrs: '7 Hrs',
+            topics: [
+              { text: 'Air, water, soil & noise pollution; Greenhouse effect, Ozone depletion, CFCs & Acid rain', sure: false },
+              { text: 'Green Chemistry: 12 Principles with examples, Fuel cells & Hydrogen as green fuel', sure: true },
+              { text: 'E-waste Management: Composition, health impacts, Recycling, 5R Principle & India E-Waste Rules', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 1,
+        type: 'Theory',
+        code: 'CSLC103',
+        title: 'Programming for Problem Solving (C)',
+        credits: 2,
+        ltp: '2-0-0',
+        sureShotNote: 'Radix conversion & 1’s/2’s complement subtraction (Unit 2), Loops & switch-case programs (Unit 4), and Recursion, Pointers, Structures vs Union & File handling in C (Unit 5) appear in almost every RTU paper.',
+        units: [
+          {
+            unit: 'Unit 1: Fundamentals of Computer',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Stored program architecture, Primary memory & Secondary storage devices', sure: true },
+              { text: 'Random, Direct & Sequential access methods; High-level, Assembly & Low-level languages', sure: false },
+              { text: 'Representing algorithms through flowcharts and pseudo code', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 2: Number System',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Radix r representation (r = 2, 8, 10, 16) and inter-base conversions', sure: true },
+              { text: "r's and (r-1)'s complement, Binary addition and Binary subtraction", sure: true },
+              { text: 'Representation of alphabets (ASCII / character encoding)', sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 3: C Programming Basics',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Problem specification, flowcharts, data types, operators & assignment statements', sure: false },
+              { text: 'Formatted & unformatted input/output statements (scanf, printf) & simple C programs', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Decision Making & Loops in C',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'if, if-else, nested if-else and switch statements', sure: true },
+              { text: 'for, while, and do-while loops (entry vs exit controlled)', sure: true },
+              { text: 'break and continue statements with C program examples', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 5: Arrays, Functions, Pointers & Files',
+            hrs: '6 Hrs',
+            topics: [
+              { text: '1D & 2D Arrays (matrix operations, sorting/searching)', sure: true },
+              { text: 'Functions, parameter passing (call by value vs reference) & Recursion', sure: true },
+              { text: 'Structures, Unions, Pointers and File / multi-file handling in C', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 1,
+        type: 'Theory',
+        code: 'CSLC104',
+        title: 'Digital Electronics',
+        credits: 2,
+        ltp: '2-0-0',
+        sureShotNote: 'K-Map minimization with Don’t Care conditions + NAND/NOR universal gate realization (Unit 2), Full Adder, MUX/DEMUX & Decoder design (Unit 4), and JK/Master-Slave Flip-Flops + Synchronous Counters (Unit 5) are top-scoring RTU questions.',
+        units: [
+          {
+            unit: 'Unit 1: Fundamental Concepts',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Number systems, binary codes (BCD, Gray, Excess-3) & code conversions', sure: true },
+              { text: 'Sign & magnitude, fixed-point & complement arithmetic', sure: false },
+              { text: 'Postulates and Theorems of Boolean algebra (De Morgan’s laws)', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 2: Minimization Techniques & Logic Gates',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'AND, OR, NOT, NAND, NOR, XOR, XNOR gates & Universal gate implementation', sure: true },
+              { text: 'Principle of Duality, Minterm, Maxterm, SOP & POS forms', sure: true },
+              { text: "Karnaugh Map (K-Map) minimization (3 & 4 variables) with Don't care conditions", sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 3: Digital Logic Gate Characteristics',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'TTL logic gate characteristics (fan-in, fan-out, noise margin, propagation delay)', sure: true },
+              { text: 'Operation of TTL NAND gate circuitry, Open collector TTL & Three-state logic', sure: false },
+              { text: 'TTL subfamilies, MOS & CMOS logic families comparison', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Combinational Circuits',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Half/Full Adder, Half/Full Subtractor & BCD Adder', sure: true },
+              { text: 'Encoder, Decoder & BCD to 7-segment decoder', sure: true },
+              { text: 'Multiplexer (MUX) and Demultiplexer (DEMUX) circuit design', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 5: Sequential Circuits',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Latches & Flip-Flops: SR, JK, D, T, Master-Slave JK & characteristic tables/equations', sure: true },
+              { text: 'Synchronous counters & Synchronous Up/Down counters', sure: true },
+              { text: 'Registers and Shift Registers (SISO, SIPO, PISO, PIPO)', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 1,
+        type: 'Theory',
+        code: 'CSLS101',
+        title: 'Fundamental of Cyber Security & Ethical Hacking',
+        credits: 3,
+        ltp: '3-0-0',
+        sureShotNote: 'Ransomware, Zero-day attacks & IT Act 2000 offences (Unit 2), DoS/DDoS, Phishing/Vishing/Smishing & Darknet (Units 3–4), and 5 Phases of Ethical Hacking, Footprinting, Spoofing, Sniffing & Nmap (Unit 5).',
+        units: [
+          {
+            unit: 'Unit 1: Introduction to Cyber Security',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Defining Cyberspace, Overview of Computer & Web technology, Architecture of cyberspace', sure: false },
+              { text: 'Regulation of cyberspace, Concept of cyber security, Issues and challenges', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 2: Cyber Crime and Cyber Law',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Malware, Ransomware, Virus, Trojans, Data breach, Zero-day and Zero-click attacks', sure: true },
+              { text: 'Reporting cyber crimes, IT Act 2000 and its amendments, Cyber crime offences', sure: true },
+              { text: 'Organizations dealing with Cyber crime and Cyber security in India (CERT-In, etc.)', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 3: Cyber Security Attacks',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Terminologies: Attack vector, attack surface, threat, risk, vulnerability, exploit, hacker', sure: true },
+              { text: 'Non-state actors, Cyber terrorism, Cyberwarfare & Critical National Infrastructure protection', sure: false },
+              { text: 'Attacks on systems & mobiles: Data diddling, Spyware, Logic bombs, DoS, DDoS & APTs', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Online & Social Media Cyber Crimes',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Phishing, Vishing, Smishing, Email scams, Online payment/card fraud & Sextortion', sure: true },
+              { text: 'Cyberbullying, Website defacement, Cyber-squatting, Pharming, Espionage & Cryptojacking', sure: true },
+              { text: 'Darknet illegal trades & Social media identity theft / impersonation / fake news', sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 5: Ethical Hacking Overview',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Ethical hacking concepts & the 5 phases involved in hacking', sure: true },
+              { text: 'Footprinting, Reconnaissance tools, Port scanning, Nmap & Ping sweeps', sure: true },
+              { text: 'Keyloggers, Sniffers, Spoofing, Strong Password policy & Data backup strategies', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 1,
+        type: 'Theory',
+        code: 'RTLA101',
+        title: 'Communication Skills',
+        credits: 2,
+        ltp: '2-0-0',
+        sureShotNote: '7 Cs & Barriers to communication (Unit 1), Formal Business Letter + Meeting Agenda & Minutes drafting (Unit 2), Paraphrasing/Summarising & Technical Instructions (Unit 3), and Presentation/Public Speaking delivery (Unit 4).',
+        units: [
+          {
+            unit: 'Unit 1: Fundamentals of Oral Communication',
+            hrs: '7 Hrs',
+            topics: [
+              { text: 'Communication process, verbal & non-verbal communication, barriers to communication', sure: true },
+              { text: 'Interpersonal, group, telephonic & online communication; effective listening & speaking', sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 2: Professional & Business Communication',
+            hrs: '7 Hrs',
+            topics: [
+              { text: 'Business correspondence principles, professional emails & formal letters (enquiry, complaint, request)', sure: true },
+              { text: 'Business meetings: Agenda preparation, Minutes of Meetings (MoM) & workplace etiquette', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 3: Academic & Technical Writing',
+            hrs: '7 Hrs',
+            topics: [
+              { text: 'Academic writing principles, paraphrasing, summarising, coherence & cohesion', sure: true },
+              { text: 'Essay writing, writing instructions/recommendations & user manuals', sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 4: Public Speaking & Presentation Skills',
+            hrs: '7 Hrs',
+            topics: [
+              { text: 'Public speaking techniques, welcome address, vote of thanks & introducing guests', sure: false },
+              { text: 'Presentation planning, audience awareness & effective use of visual aids', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 1,
+        type: 'Lab',
+        code: 'CSPC102 (CHEMPC102)',
+        title: 'Engineering Chemistry Lab',
+        credits: 1,
+        ltp: '0-0-2',
+        sureShotNote: 'For RTU practical & viva: memorize EDTA hardness formula & EBT endpoint, Winkler’s Dissolved Oxygen reagents, NaOH/Na2CO3 double-indicator titration logic, and Redwood Viscometer / Pensky-Marten apparatus uses.',
+        units: [
+          {
+            unit: 'All 10 Practical Experiments',
+            hrs: '20 Hrs',
+            topics: [
+              { text: 'Exp 1: Determination of total, permanent & temporary hardness of water by EDTA method', sure: true },
+              { text: 'Exp 2: Determination of Dissolved Oxygen (DO) in water iodometrically', sure: true },
+              { text: 'Exp 3: Determination of conductivity and pH of water using conductivity & pH meter', sure: false },
+              { text: 'Exp 4: Determination of strength of CuSO4 solution iodometrically using hypo solution', sure: false },
+              { text: 'Exp 5: Determination of strength of NaOH and Na2CO3 in an alkali mixture', sure: true },
+              { text: 'Exp 6: Proximate analysis of Coal (moisture, volatile matter, ash, fixed carbon)', sure: true },
+              { text: 'Exp 7: Study of the working of Bomb Calorimeter for calorific value', sure: true },
+              { text: 'Exp 8: Flash & fire point (Pensky-Marten) and cloud & pour point of lubricating oil', sure: true },
+              { text: 'Exp 9: Kinematic viscosity of lubricating oil by Redwood Viscometer No. 1', sure: false },
+              { text: 'Exp 10: Study of the synthesis of Aspirin / Paracetamol', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 1,
+        type: 'Lab',
+        code: 'CSPC101',
+        title: 'Programming for Problem Solving Lab (C)',
+        credits: 1,
+        ltp: '0-0-2',
+        sureShotNote: 'Practice writing bug-free C code on paper and Turbo C++/GCC for array addition, string sorting, recursive factorial/Fibonacci, struct vs union memory size, and pointer swapping.',
+        units: [
+          {
+            unit: 'All 12 C Programming Lab Experiments',
+            hrs: '16 Hrs',
+            topics: [
+              { text: 'EXP 1: Program to print your name and roll number', sure: false },
+              { text: 'EXP 2: Program to deliver non-defective items (conditional statements)', sure: false },
+              { text: 'EXP 3: Program for filtering grains of different grades (switch/else-if ladder)', sure: false },
+              { text: 'EXP 4: Experiments using while and do-while loops', sure: true },
+              { text: 'EXP 5: Experiments using iterative statements (for loop patterns/series)', sure: true },
+              { text: 'EXP 6: Program to add respective elements of 2 arrays', sure: true },
+              { text: 'EXP 7: Program to sort names of a student list (2D char array + strcmp/strcpy)', sure: true },
+              { text: 'EXP 8: Recursive concept experiment (Factorial / Fibonacci / GCD)', sure: true },
+              { text: 'EXP 9: Modular functions & parameter passing experiment', sure: false },
+              { text: 'EXP 10: Difference between struct and union experiment', sure: true },
+              { text: 'EXP 11: Pointers & pointer arithmetic experiment', sure: true },
+              { text: 'EXP 12: Command line arguments (argc, argv) experiment', sure: false }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 1,
+        type: 'Lab',
+        code: 'RTPA101 & RTPV101',
+        title: 'Communication Skills Lab & Induction Program',
+        credits: 2,
+        ltp: '0-0-4',
+        sureShotNote: '1 Credit for Communication Skills Lab (RTPA101) + 1 Credit for Induction Program (RTPV101). Easy O/A+ grades if you complete JAM sessions, listening logs, and the Induction group report.',
+        units: [
+          {
+            unit: 'RTPA101: Communication Skills Lab (1 Credit)',
+            hrs: '24 Hrs',
+            topics: [
+              { text: 'Exp 1: Speaking Skills — Self-introduction, JAM, role plays, GD & grammar', sure: true },
+              { text: 'Exp 2: Listening Skills — Audio/video comprehension, note-taking & dictation', sure: false },
+              { text: 'Exp 3: Reading Skills — Skimming, scanning, cloze tests, idioms & summarising', sure: false },
+              { text: 'Exp 4: Writing Skills — Paragraph writing, error detection, informal letters & emails', sure: true }
+            ]
+          },
+          {
+            unit: 'RTPV101: Induction Program Activities (1 Credit)',
+            hrs: '30 Hrs',
+            topics: [
+              { text: 'Activities 1–5: Yoga/Wellness, Creative Arts, UHV Peer Relations, Literary JAM & Digital Literacy', sure: false },
+              { text: 'Activities 6–10: NEP 2020 Orientation, Expert Lecture, Local Field Visit, Mentoring & Final PPT', sure: true }
+            ]
+          }
+        ]
+      },
+
+      // ================= SEMESTER 2 =================
+      {
+        sem: 2,
+        type: 'Theory',
+        code: 'CSLC105 (MATHLE101.2)',
+        title: 'Computational Mathematics',
+        credits: 4,
+        ltp: '3-1-0',
+        sureShotNote: 'Bayes’ theorem & Moment Generating Functions (Unit 1), Binomial/Poisson/Normal distribution numericals (Unit 2), Karl Pearson correlation & Regression lines (Unit 3), Lagrangian optimization (Unit 4), and Simplex & Transportation/Assignment problems (Unit 5).',
+        units: [
+          {
+            unit: 'Unit 1: Probability',
+            hrs: '7 Hrs',
+            topics: [
+              { text: 'Probability definitions, conditional probability & Bayes theorem', sure: true },
+              { text: 'Discrete & Continuous random variables, Mathematical Expectations & MGF', sure: true },
+              { text: "Variance, correlation coefficients, Chebyshev's Inequality, Skewness & Kurtosis", sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 2: Probability Distributions',
+            hrs: '10 Hrs',
+            topics: [
+              { text: 'Binomial distribution & Poisson distribution and their relations', sure: true },
+              { text: 'Normal distribution (standard normal Z-table problems)', sure: true },
+              { text: 'Uniform distribution and Exponential distribution', sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 3: Correlation & Regression',
+            hrs: '5 Hrs',
+            topics: [
+              { text: "Karl Pearson's correlation coefficient & Spearman's Rank correlation", sure: true },
+              { text: 'Curve fitting (method of least squares) & Lines of Regression', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Optimization',
+            hrs: '10 Hrs',
+            topics: [
+              { text: 'Formulation of engineering design problems as Mathematical Programming Problems', sure: false },
+              { text: 'Single & Multivariable Optimization with and without constraints (Lagrangian theory)', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 5: Linear Programming',
+            hrs: '10 Hrs',
+            topics: [
+              { text: 'Simplex method, Two-Phase Method and Duality in Linear Programming', sure: true },
+              { text: 'Transportation Problems (NWCR, Least Cost, VAM) & Assignment Problems (Hungarian)', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 2,
+        type: 'Theory',
+        code: 'CSLC106 (PHYSLC102)',
+        title: 'Engineering Physics',
+        credits: 3,
+        ltp: '3-0-0',
+        sureShotNote: 'Optical fiber Acceptance Angle & Numerical Aperture derivation (Unit 1), Einstein’s A & B coefficients + He-Ne Laser (Unit 2), Hall Effect derivation & Fermi energy (Unit 3), and Maxwell’s 4 equations + Poynting theorem (Unit 4).',
+        units: [
+          {
+            unit: 'Unit 1: Coherence and Optical Fibers',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Spatial & temporal coherence, coherence length, coherence time, Q-factor & visibility', sure: false },
+              { text: 'Optical fiber waveguide, Maximum acceptance angle & Numerical Aperture (NA)', sure: true },
+              { text: 'Applications of optical fiber in communication & sensors', sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 2: LASER',
+            hrs: '8 Hrs',
+            topics: [
+              { text: "Principle of LASER, Population inversion, Einstein's theory & Einstein's A, B coefficients", sure: true },
+              { text: 'Construction and working of He-Ne laser and Semiconductor laser', sure: true },
+              { text: 'Properties and applications of Lasers in Science, Engineering & Medicine', sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 3: Material Science & Semiconductor Physics',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Covalent & metallic bonding, Energy bands in Conductors, Semiconductors & Insulators', sure: false },
+              { text: 'Intrinsic & extrinsic semiconductors, Fermi-Dirac distribution & Fermi energy', sure: true },
+              { text: 'Hall Effect: Theory, Hall Coefficient derivation and applications', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Introduction to Electromagnetism',
+            hrs: '8 Hrs',
+            topics: [
+              { text: "Gradient, divergence & curl; Biot-Savart law, Faraday's law & Displacement current", sure: true },
+              { text: "Maxwell's equations in differential and integral forms", sure: true },
+              { text: 'Properties of EM waves, energy flow & Poynting theorem', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 5: Nanomaterials and Applications',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Nanoscience background, Surface area to volume ratio, stabilizers & general properties', sure: true },
+              { text: 'Applications of nanomaterials in sensors, electronics, IT & environment', sure: false }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 2,
+        type: 'Theory',
+        code: 'CSLC107',
+        title: 'Data Analysis and AI using Python',
+        credits: 2,
+        ltp: '2-0-0',
+        sureShotNote: 'Graph search algorithms & Reinforcement learning overview (Unit 2), Recursion, lambda & variable scopes (Unit 3), List vs Tuple vs Set vs Dictionary + Exception handling (Unit 4), and Inheritance, Generators & Decorators (Unit 5).',
+        units: [
+          {
+            unit: 'Unit 1: Data Analysis Fundamentals',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Types of data analysis techniques/methods & Data analysis process', sure: false },
+              { text: 'Steps of web data analysis (identify, extract, prepare, integrate & consume) & ethics/privacy', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 2: Introduction to Artificial Intelligence',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Graph search algorithms (BFS, DFS, A*), classification, optimization & reinforcement learning', sure: true },
+              { text: 'AI applications: game-playing engines, handwriting recognition & machine translation', sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 3: Python Functions & Scopes',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Keywords, data types, type conversion, operators, if-else, loops, break/continue/pass', sure: false },
+              { text: 'Functions, arguments, recursion, anonymous (lambda) functions & local/nonlocal/global scope', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Python Data Structures & Files',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'List, tuple, string, set and dictionary operations & comparisons', sure: true },
+              { text: 'File operations, exception handling (try-except-finally) & user-defined exceptions', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 5: Object-Oriented & Advanced Python',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Classes, multiple inheritance & operator overloading', sure: true },
+              { text: 'Iterator, generator (yield), closure, decorator, @property, date/time & sleep()', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 2,
+        type: 'Theory',
+        code: 'CSLC108',
+        title: 'Electrical and Electronics Engineering',
+        credits: 2,
+        ltp: '2-0-0',
+        sureShotNote: 'KVL/KCL + RMS/Average value derivation (Unit 1), Series RLC resonance & Star-Delta 3-phase relations (Unit 2), Zener diode voltage regulator & LED/Photodiode (Unit 3), BJT CE/CB/CC configurations (Unit 4), and Bridge Rectifier with Pi-filter (Unit 5).',
+        units: [
+          {
+            unit: 'Unit 1: DC and AC Circuits',
+            hrs: '6 Hrs',
+            topics: [
+              { text: "Ohm's law, series/parallel circuits, power dissipation & Kirchhoff's laws (KCL, KVL)", sure: true },
+              { text: 'Sinusoidal signals, instantaneous, peak, R.M.S. and Average values', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 2: Series, Parallel & Three-Phase Circuits',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'R-L, R-C & R-L-C series/parallel AC circuits, phasor diagrams, power & power factor', sure: true },
+              { text: 'Three-phase star & delta connections (balanced load), line & phase voltage/current relations', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 3: Semiconductor Devices & Diodes',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Intrinsic & extrinsic semiconductors, PN junction diode', sure: false },
+              { text: 'Zener diode, Photodiode, LED, Varactor diode & Tunnel diode characteristics', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Transistors (BJT & FET)',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'BJT construction & characteristics in Common Base, Common Emitter & Common Collector modes', sure: true },
+              { text: 'Field Effect Transistor (FET) construction and characteristics', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 5: Rectifiers and Filter Circuits',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Half-wave, Full-wave and Bridge rectifier circuits and ripple factor/efficiency analysis', sure: true },
+              { text: 'L, C and Pi filters analysis & Introduction to Integrated Circuits (ICs)', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 2,
+        type: 'Theory',
+        code: 'CSLS102',
+        title: 'Financial Literacy for Engineers',
+        credits: 3,
+        ltp: '3-0-0',
+        sureShotNote: 'Time Value of Money & Inflation (Unit 1), UPI/NEFT/RTGS, EMI & Income Tax/GST basics (Unit 2), FD/PPF/Mutual Funds/Insurance comparison (Unit 3), and Startup Funding: Angel Investors, Venture Capital & Cash Flow (Unit 5).',
+        units: [
+          {
+            unit: 'Unit 1: Basics of Financial Literacy',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Income, expenses, savings, budgeting, financial goals, Time Value of Money & Inflation', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 2: Banking and Taxation',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Indian banking system, bank accounts, UPI, NEFT, RTGS, loans/EMIs, Income Tax & GST', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 3: Savings, Investment & Insurance',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'FD, RD, PPF, Mutual Funds, Shares, Gold, Risk-Return tradeoff, Life & General Insurance', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Digital Finance & Financial Security',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Digital payment systems, mobile wallets, cyber frauds, safe transactions & consumer rights', sure: false }
+            ]
+          },
+          {
+            unit: 'Unit 5: Entrepreneurial Finance',
+            hrs: '8 Hrs',
+            topics: [
+              { text: 'Startup costs, Own funds, Bank loans, Venture Capital, Angel Investors, Govt schemes & Cash Flow', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 2,
+        type: 'Theory',
+        code: 'RTLM101',
+        title: 'Universal Human Values & Professional Ethics',
+        credits: 2,
+        ltp: '2-0-0',
+        sureShotNote: 'Self-Exploration & Natural Acceptance (Unit 1), Coexistence of Self (I) & Body + Sanyam & Swasthya (Unit 2), Trust & Respect: Intention vs Competence (Unit 3), Four Orders of Nature (Unit 4), and Ethical Human Conduct & Whistle-blowing (Unit 5).',
+        units: [
+          {
+            unit: 'Unit 1: Introduction to Universal Human Values',
+            hrs: '5 Hrs',
+            topics: [
+              { text: 'Value education guidelines, Continuous Happiness & Prosperity, Natural Acceptance & Right Understanding', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 2: Harmony with Self',
+            hrs: '5 Hrs',
+            topics: [
+              { text: "Self-Exploration, coexistence of conscious 'Self' (I) & material 'Body', Sanyam & Swasthya", sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 3: Harmony with Family and Society',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Trust, Respect, difference between Intention & Competence, Undivided Society & Universal Order', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 4: Harmony in Nature and Existence',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Four orders of nature, interconnectedness, recyclability & Existence as Co-existence (Sah-astitva)', sure: true }
+            ]
+          },
+          {
+            unit: 'Unit 5: Professional Ethics',
+            hrs: '6 Hrs',
+            topics: [
+              { text: 'Ethical human conduct, engineering safety responsibilities, whistle-blowing & holistic technologies', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 2,
+        type: 'Lab',
+        code: 'CSPC103 (PHYSPC102)',
+        title: 'Engineering Physics Lab',
+        credits: 1,
+        ltp: '0-0-2',
+        sureShotNote: 'For viva & practical exam: know the formulas for Newton’s rings wavelength, Diffraction grating d*sin(theta) = n*lambda, RC time constant tau = R*C, and Carey Foster bridge specific resistance.',
+        units: [
+          {
+            unit: 'All 10 Physics Lab Experiments',
+            hrs: '20 Hrs',
+            topics: [
+              { text: 'Exp 1: Determine height of a given object using Sextant', sure: false },
+              { text: 'Exp 2: Wavelength of mercury lines by Plane Diffraction Grating & spectrometer', sure: true },
+              { text: 'Exp 3: Determination of energy band gap of semiconductor P-N junction diode', sure: true },
+              { text: "Exp 4: Wavelength of sodium light by Newton's Ring experiment", sure: true },
+              { text: 'Exp 5: Characteristics curve of a Zener diode', sure: true },
+              { text: 'Exp 6: Charging and discharging of a condenser & time constant (RC)', sure: true },
+              { text: 'Exp 7: Dispersive power of prism material using spectrometer', sure: false },
+              { text: 'Exp 8: Characteristics curve of PNP/NPN transistor in Common Base configuration', sure: false },
+              { text: 'Exp 9: Characteristics curve of a Light Emitting Diode (LED)', sure: false },
+              { text: 'Exp 10: Specific resistance of wire using Carey Foster Bridge', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 2,
+        type: 'Lab',
+        code: 'CSPC104',
+        title: 'Data Analysis & AI using Python Lab',
+        credits: 1,
+        ltp: '0-0-2',
+        sureShotNote: 'Focus on Python dictionaries/sets, lambda functions, recursion, file read/write modes, and try-except blocks for practical lab tests.',
+        units: [
+          {
+            unit: 'All 12 Python Lab Experiments',
+            hrs: '16 Hrs',
+            topics: [
+              { text: 'EXP 1–3: Statements, indentation, variables, data types, type conversion, I/O & operators', sure: false },
+              { text: 'EXP 4–6: Flow control (if-else, for, while, break, continue, pass)', sure: true },
+              { text: 'EXP 7–9: Functions, arguments, recursion, lambda functions & local/nonlocal/global scope', sure: true },
+              { text: 'EXP 10–12: Tuple, string, set, dictionary, file operations & exception handling', sure: true }
+            ]
+          }
+        ]
+      },
+      {
+        sem: 2,
+        type: 'Lab',
+        code: 'RTPM101 & RTPV102',
+        title: 'UHV Activities & NSS Essentials',
+        credits: 2,
+        ltp: '0-0-4',
+        sureShotNote: '1 Credit for UHV Activities (RTPM101) + 1 Credit for NSS (RTPV102). Note: NSS requires minimum 75% attendance (50% attendance + 30% activities + 20% camp weightage).',
+        units: [
+          {
+            unit: 'RTPM101: Universal Human Values Activities (1 Credit)',
+            hrs: '24 Hrs',
+            topics: [
+              { text: 'Exp 1–4: 4-Year Self-Reflection Vision, Global Challenges, Desire Resource Footprint & Gratitude Letter', sure: true },
+              { text: 'Exp 5–8: Human Value Narration, Four Orders of Nature, 5 Dimensions of Society & Sustainable Nation', sure: false }
+            ]
+          },
+          {
+            unit: 'RTPV102: Essentials of National Service Scheme - NSS (1 Credit)',
+            hrs: '30 Hrs',
+            topics: [
+              { text: 'NSS Structure, Emblem/Badge, Lakshya Geet, Environment Conservation & Disaster Management', sure: true },
+              { text: 'Field Activities: Yoga Day, Tree Plantation, Blood Donation, Swachhata Rally & Special Camp (75% Att. Req)', sure: true }
+            ]
+          }
+        ]
+      }
+    ];
+
+    const GRADE_POINTS = [
+      { label: 'O (Outstanding • 10)', val: 10 },
+      { label: 'A+ (Excellent • 9)', val: 9 },
+      { label: 'A (Very Good • 8)', val: 8 },
+      { label: 'B+ (Good • 7)', val: 7 },
+      { label: 'B (Above Avg • 6)', val: 6 },
+      { label: 'C (Average • 5)', val: 5 },
+      { label: 'P (Pass • 4)', val: 4 },
+      { label: 'F (Fail • 0)', val: 0 }
+    ];
+
+    let activeSem = 1;
+    let typeFilter = 'all';
+    let checkedTopics = JSON.parse(localStorage.getItem('prince_rtu_syl_checked_v1')) || {};
+    let savedGrades = JSON.parse(localStorage.getItem('prince_rtu_grades_v1')) || {};
+    let openCards = { 'CSLC101 (MATHLC101)': true };
+
+    function saveState() {
+      localStorage.setItem('prince_rtu_syl_checked_v1', JSON.stringify(checkedTopics));
+      localStorage.setItem('prince_rtu_grades_v1', JSON.stringify(savedGrades));
+    }
+
+    function topicKey(subCode, uIdx, tIdx) {
+      return `${subCode}__${uIdx}__${tIdx}`;
+    }
+
+    function updateOverallProgress() {
+      let total = 0, done = 0;
+      SYLLABUS_DATA.forEach(sub => {
+        sub.units.forEach((u, uIdx) => {
+          u.topics.forEach((t, tIdx) => {
+            total++;
+            if (checkedTopics[topicKey(sub.code, uIdx, tIdx)]) done++;
+          });
+        });
+      });
+      const pct = total === 0 ? 0 : Math.round((done / total) * 100);
+      document.getElementById('overall-progress-text').textContent = `${pct}% (${done} / ${total} topics)`;
+      document.getElementById('overall-progress-fill').style.width = `${pct}%`;
+    }
+
+    function toggleTopic(key) {
+      checkedTopics[key] = !checkedTopics[key];
+      saveState();
+      updateOverallProgress();
+      renderSyllabus();
+    }
+
+    function toggleCard(code) {
+      openCards[code] = !openCards[code];
+      renderSyllabus();
+    }
+
+    function setTypeFilter(type) {
+      typeFilter = type;
+      ['all', 'theory', 'lab', 'sureshot'].forEach(id => {
+        document.getElementById('chip-' + id).classList.remove('active');
+      });
+      document.getElementById('chip-' + type.toLowerCase()).classList.add('active');
+      renderSyllabus();
+    }
+
+    function renderSyllabus() {
+      const container = document.getElementById('syllabus-container');
+      const query = document.getElementById('search-box').value.trim().toLowerCase();
+
+      const filteredSubs = SYLLABUS_DATA.filter(s => {
+        if (s.sem !== activeSem) return false;
+        if (typeFilter === 'Theory' && s.type !== 'Theory') return false;
+        if (typeFilter === 'Lab' && s.type !== 'Lab') return false;
+        return true;
+      });
+
+      let html = '';
+      filteredSubs.forEach(sub => {
+        let subTotal = 0, subDone = 0;
+        sub.units.forEach((u, uIdx) => {
+          u.topics.forEach((t, tIdx) => {
+            subTotal++;
+            if (checkedTopics[topicKey(sub.code, uIdx, tIdx)]) subDone++;
+          });
+        });
+        const subPct = subTotal === 0 ? 0 : Math.round((subDone / subTotal) * 100);
+
+        // Filter units/topics by search & sureshot
+        const matchingUnits = sub.units.map((u, uIdx) => {
+          const topics = u.topics.map((t, tIdx) => ({ ...t, uIdx, tIdx })).filter(t => {
+            if (typeFilter === 'sureshot' && !t.sure) return false;
+            if (!query) return true;
+            return (
+              t.text.toLowerCase().includes(query) ||
+              u.unit.toLowerCase().includes(query) ||
+              sub.title.toLowerCase().includes(query) ||
+              sub.code.toLowerCase().includes(query)
+            );
+          });
+          return { ...u, uIdx, topics };
+        }).filter(u => u.topics.length > 0);
+
+        if (matchingUnits.length === 0) return;
+
+        const isOpen = query.length > 0 || typeFilter === 'sureshot' || !!openCards[sub.code];
+
+        html += `
+          <div class="subject-card">
+            <div class="subject-header" onclick="toggleCard('${sub.code}')">
+              <div>
+                <span class="sub-code">${sub.code} • ${sub.type} • ${sub.credits} Credits</span>
+                <div class="sub-title">${sub.title}</div>
+                <div class="sub-info">L-T-P: ${sub.ltp} • ${subDone}/${subTotal} topics completed</div>
+              </div>
+              <div class="sub-right">
+                <div class="sub-pct">${subPct}%</div>
+                <div class="chevron">${isOpen ? '▲ Hide' : '▼ Topics'}</div>
+              </div>
+            </div>
+            ${isOpen ? `
+              <div class="subject-body">
+                <div class="must-study-box">
+                  <strong>🎯 RTU Exam Must-Study Focus</strong>
+                  ${sub.sureShotNote}
+                </div>
+                ${matchingUnits.map(u => `
+                  <div class="unit-block">
+                    <div class="unit-head">
+                      <span class="unit-name">${u.unit}</span>
+                      <span class="unit-hrs">${u.hrs}</span>
+                    </div>
+                    ${u.topics.map(t => {
+                      const k = topicKey(sub.code, t.uIdx, t.tIdx);
+                      const isDone = !!checkedTopics[k];
+                      return `
+                        <label class="topic-row ${isDone ? 'done' : ''}">
+                          <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleTopic('${k}')" />
+                          <span class="topic-text">
+                            ${t.text}
+                            ${t.sure ? '<span class="tag-sure">SURE-SHOT</span>' : ''}
+                          </span>
+                        </label>
+                      `;
+                    }).join('')}
+                  </div>
+                `).join('')}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      });
+
+      container.innerHTML = html || `
+        <div class="glass-panel" style="text-align:center; color:var(--text-soft);">
+          No matching topics found in Semester ${activeSem}. Try clearing your search or switching semesters.
+        </div>`;
+    }
+
+    function renderSureShotGuide() {
+      const container = document.getElementById('sureshot-list');
+      container.innerHTML = SYLLABUS_DATA.map(sub => {
+        const highYieldTopics = [];
+        sub.units.forEach(u => {
+          u.topics.forEach(t => {
+            if (t.sure) highYieldTopics.push(`<strong>${u.unit.split(':')[0]}:</strong> ${t.text}`);
+          });
+        });
+        return `
+          <div class="unit-block">
+            <div class="unit-head">
+              <span class="unit-name">Sem ${sub.sem} • ${sub.title} (${sub.credits} Cr)</span>
+              <span class="unit-hrs">${highYieldTopics.length} Key Topics</span>
+            </div>
+            <p style="font-size:0.78rem; color:var(--amber-text); margin-bottom:8px; font-weight:600;">
+              💡 ${sub.sureShotNote}
+            </p>
+            <ul style="padding-left:18px; font-size:0.80rem; line-height:1.55; color:var(--text-main);">
+              ${highYieldTopics.map(item => `<li>${item}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderCgpaCalculator() {
+      [1, 2].forEach(semNum => {
+        const box = document.getElementById('cgpa-sem' + semNum);
+        const semSubs = SYLLABUS_DATA.filter(s => s.sem === semNum);
+        box.innerHTML = semSubs.map(sub => {
+          const currentVal = savedGrades[sub.code] !== undefined ? savedGrades[sub.code] : 9;
+          return `
+            <div class="grade-row">
+              <div>
+                <div style="font-size:0.84rem; font-weight:700;">${sub.title}</div>
+                <div style="font-size:0.73rem; color:var(--text-soft);">${sub.code} • ${sub.credits} Credits</div>
+              </div>
+              <select class="grade-select" onchange="updateGrade('${sub.code}', this.value)">
+                ${GRADE_POINTS.map(g => `<option value="${g.val}" ${currentVal === g.val ? 'selected' : ''}>${g.label}</option>`).join('')}
+              </select>
+            </div>
+          `;
+        }).join('');
+      });
+      calculateCgpa();
+    }
+
+    function updateGrade(code, val) {
+      savedGrades[code] = Number(val);
+      saveState();
+      calculateCgpa();
+    }
+
+    function calculateCgpa() {
+      let s1Pts = 0, s1Cr = 0, s2Pts = 0, s2Cr = 0;
+      SYLLABUS_DATA.forEach(sub => {
+        const gp = savedGrades[sub.code] !== undefined ? savedGrades[sub.code] : 9;
+        if (sub.sem === 1) {
+          s1Pts += gp * sub.credits;
+          s1Cr += sub.credits;
+        } else {
+          s2Pts += gp * sub.credits;
+          s2Cr += sub.credits;
+        }
+      });
+      const sgpa1 = s1Cr ? (s1Pts / s1Cr) : 0;
+      const sgpa2 = s2Cr ? (s2Pts / s2Cr) : 0;
+      const cgpa = (s1Cr + s2Cr) ? ((s1Pts + s2Pts) / (s1Cr + s2Cr)) : 0;
+
+      document.getElementById('cgpa-display').textContent = cgpa.toFixed(2);
+      document.getElementById('sgpa-breakdown').textContent =
+        `Sem 1 SGPA: ${sgpa1.toFixed(2)} (${s1Cr} Cr) • Sem 2 SGPA: ${sgpa2.toFixed(2)} (${s2Cr} Cr)`;
+    }
+
+    function exportProgress() {
+      const data = JSON.stringify({ checkedTopics, savedGrades }, null, 2);
+      const blob = new Blob([data], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'prince-rtu-year1-syllabus-progress.json';
+      a.click();
+    }
+
+    function importProgress(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        try {
+          const parsed = JSON.parse(ev.target.result);
+          if (parsed.checkedTopics) checkedTopics = parsed.checkedTopics;
+          if (parsed.savedGrades) savedGrades = parsed.savedGrades;
+          saveState();
+          updateOverallProgress();
+          renderSyllabus();
+          renderCgpaCalculator();
+          alert('Syllabus progress restored!');
+        } catch (err) {
+          alert('Invalid backup file.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function resetProgress() {
+      if (!confirm('Reset all checked syllabus topics and CGPA grades?')) return;
+      checkedTopics = {};
+      savedGrades = {};
+      saveState();
+      updateOverallProgress();
+      renderSyllabus();
+      renderCgpaCalculator();
+    }
+
+    function switchTab(tab, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+
+      document.getElementById('view-syllabus').classList.add('hidden');
+      document.getElementById('view-sure').classList.add('hidden');
+      document.getElementById('view-cgpa').classList.add('hidden');
+      document.getElementById('view-kit').classList.add('hidden');
+
+      if (tab === 'sem1' || tab === 'sem2') {
+        activeSem = tab === 'sem1' ? 1 : 2;
+        document.getElementById('view-syllabus').classList.remove('hidden');
+        renderSyllabus();
+      } else {
+        document.getElementById('view-' + tab).classList.remove('hidden');
+      }
+    }
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+
+    updateOverallProgress();
+    renderSyllabus();
+    renderSureShotGuide();
+    renderCgpaCalculator();
+  </script>
+</body>
+</html>
